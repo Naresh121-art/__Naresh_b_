@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #ff758c, #ff7eb3);
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 30px rgba(255,255,255,0.5);
+}
+
+h1 {
+    font-size: 2.2em;
+}
+
+p {
+    font-size: 1.3em;
+}
+
+.buttons {
+    margin-top: 25px;
+    position: relative;
+    height: 120px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#yesBtn {
+    background: #ff004f;
+    color: white;
+    position: absolute;
+}
+
+#noBtn {
+    background: white;
+    color: #ff004f;
+    position: absolute;
+    left: 120px;
+}
+
+/* 💖 Falling hearts */
+.heart {
+    position: fixed;
+    top: -20px;
+    font-size: 20px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
